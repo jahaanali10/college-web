@@ -37,3 +37,5 @@ html,body{touch-action:pan-x pan-y}input,select,textarea,.composer input{font-si
 .routine-setup summary {cursor: pointer; color: var(--olive); font-weight: 700}
 .routine-setup-actions {flex-wrap: wrap; min-width: 0; max-width: 100%}
 .routine-setup[open] .routine-setup-actions {margin-top: 12px}
+
+.monthly-expenses .card-head{margin-bottom:8px}.monthly-expenses .card-head h2{font-size:17px}.monthly-total{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}.monthly-total strong{color:var(--clay);font-size:15px;white-space:nowrap}
